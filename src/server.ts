@@ -1,6 +1,7 @@
 import { app } from './app';
+import { EnvVar, getEnv } from './utils/env.util';
 
-const port = Number(process.env.PORT ?? 3000);
+const port = Number(getEnv(EnvVar.PORT));
 
 app.listen(port, () => {
     console.log(`Quotes API listening on http://localhost:${port}`);

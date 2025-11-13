@@ -20,11 +20,9 @@ export async function getRandomQuoteFromS3(): Promise<string> {
     const bucket = getEnv(EnvVar.S3_BUCKET);
     const key = getEnv(EnvVar.S3_KEY);
 
-    const result = await s3.send(
-        new GetObjectCommand({ Bucket: bucket, Key: key })
-    );
+    const result = await s3.send(new GetObjectCommand({ Bucket: bucket, Key: key }));
 
-    if(!result.Body) {
+    if (!result.Body) {
         throw new Error('No body found in S3 response');
     }
 

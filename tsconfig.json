@@ -1,28 +1,28 @@
 {
-  "compilerOptions": {
-    // File Layout
-    "rootDir": "./src",
-    "outDir": "./dist",
+    "compilerOptions": {
+        // File Layout
+        "rootDir": "./src",
+        "outDir": "./dist",
 
-    // Runtime & Language
-    "module": "commonjs",
-    "target": "ES2022",
+        // Runtime & Language
+        "module": "commonjs",
+        "target": "ES2022",
 
-    // Debugging
-    "sourceMap": true,
+        // Debugging
+        "sourceMap": true,
 
-    // Environment
-    "types": ["node"],
+        // Environment
+        "types": ["node"],
 
-    // Type Safety
-    "strict": true,
-    "forceConsistentCasingInFileNames": true,
+        // Type Safety
+        "strict": true,
+        "forceConsistentCasingInFileNames": true,
 
-    // Interop & Performance
-    "esModuleInterop": true,
-    "skipLibCheck": true
-  },
+        // Interop & Performance
+        "esModuleInterop": true,
+        "skipLibCheck": true
+    },
 
-  // Inputs
-  "include": ["src"]
+    // Inputs
+    "include": ["src"]
 }

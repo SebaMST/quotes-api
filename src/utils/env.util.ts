@@ -11,7 +11,6 @@ export enum EnvVar {
     S3_KEY = 'S3_KEY',
 
     DDB_TABLE = 'DDB_TABLE',
-    DDB_TEXT_ATTRIBUTE = 'DDB_TEXT_ATTRIBUTE',
 
     QUOTE_SOURCE = 'QUOTE_SOURCE',
 }
